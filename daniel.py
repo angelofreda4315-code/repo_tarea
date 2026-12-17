@@ -1,3 +1,9 @@
+import streamlit as st
+
+st.title('Inicio de Sesion')
+
+
+
 contraseñas= {
     'Daniel': 1234,
     'Mariana':5678,
@@ -6,11 +12,11 @@ contraseñas= {
     'Viviana':9481,
     'Geidi': 1342
 }
-nombre = input("Ingrese su nombre: ")
-contraseña = int(input("Ingrese su contraseña: "))
+nombre = st.text_input("Ingrese su nombre: ")
+contraseña = st.number_input("Ingrese su contraseña: ", step=1, value=0)
 
 if nombre in contraseñas and contraseñas[nombre] == contraseña:
-    print("Bienvenido", nombre)
+    st.success(f"Bienvenido, {nombre}!")
 else:
-    print('Contraseña incorrecta o usuario no encontrado')
+    st.error('Contraseña incorrecta o usuario no encontrado')
 
