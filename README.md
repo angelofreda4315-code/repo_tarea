@@ -1,2 +1,2 @@
 # repo_tarea
-repositorio creado para practicar 
+terea para el viernes
